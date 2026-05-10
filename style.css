@@ -1,12 +1,114 @@
 *{
 
     margin: 0;
-    width: 0;
-    box-sizing: ;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body{
+
+        height: 100%;
+        width: 100%;
+        display: flex;
+        font-family: Arial, sans-serif;
+}
+
+#firstdiv{
+
+    background-color: #fac40b;
+    position: relative;
+    width: 60%;
+    height: 97%;
+    margin-top: 10px;
+    margin-left: 10px;
+    border-radius: 5px;
+
+}
+#secondiv{
+
+    background-color: #fae9b5;
+    position: relative;
+    width: 40%;
+    height: 97%;
+    margin-top: 10px;
+    margin-right: 10px;
+    border-radius: 5px;
+
+}
+#img1{
+
+    height: 100px;
+    margin: 10px;
+
+}
+#font1{
+
+    font-family: Arial, sans-serif;
+    font-size: 22px;
+    margin-left: 40px;
+    margin-top:     40px;
+}
+
+#boldtext{
+
+    font-size: 100px;
+    margin-left:  40px;
+    margin-bottom: 40px;
+    
+
+}
+
+#description{
+
+        margin-left: 40px;
+        margin-bottom: 40px;
+
+}
+
+#pokimg{
+    position: absolute;
+    margin-top: 7%;
+    margin-left: 45%;
+}
+
+#menu-line{
+    margin-top: 20px;
+    margin-right: 20px;
+    float: right;
+
+}
+
+#minus{
+
+    margin: 50px;
+}
+#tyrelogo{
+
+    position: absolute;
+    margin-top: 93px;
+
 }
 
 
-html, body{
+.dot-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px; /* Adjust this to change the space between dots */
+  margin-left: 90%;
+  margin-top: 50%;
+}
 
-    height:                            
+/* The basic circle shape */
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%; /* This makes the square a circle */
+}
+
+/* Colors */
+.black {
+  background-color: #000000;
+}
+
+.yellow {
+  background-color: #f1c40f; /* A standard vibrant yellow */
 }
